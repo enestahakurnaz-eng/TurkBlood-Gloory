@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "U\xE7 Beyi"
   isBoss: 1
   portrait: {fileID: 0}
-  prefab: {fileID: 0}
+  prefab: {fileID: 1439921555420870655, guid: ef855bebed3faef4cbf67158de8aca94, type: 3}
   maxHealth: 322
   overrideTuning: 1
   tuning:

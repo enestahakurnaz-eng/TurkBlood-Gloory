@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "Serdenge\xE7ti"
   isBoss: 0
   portrait: {fileID: 0}
-  prefab: {fileID: 0}
+  prefab: {fileID: 3080515148803452603, guid: 4b82907332781a44ea851e63d4cf77f7, type: 3}
   maxHealth: 220
   overrideTuning: 1
   tuning:

@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "Kervan Muhaf\u0131z\u0131"
   isBoss: 0
   portrait: {fileID: 0}
-  prefab: {fileID: 0}
+  prefab: {fileID: 4824444505287836167, guid: 0cfb3ecd20d7b984da93d583f0e29c8f, type: 3}
   maxHealth: 150
   overrideTuning: 1
   tuning:

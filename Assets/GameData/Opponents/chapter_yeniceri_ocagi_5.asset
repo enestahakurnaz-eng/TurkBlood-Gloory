@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "Ba\u015F Yeni\xE7eri"
   isBoss: 1
   portrait: {fileID: 0}
-  prefab: {fileID: 0}
+  prefab: {fileID: 3018335480483571021, guid: eaf514dcfca22b44a856ff9ad0da4458, type: 3}
   maxHealth: 0
   overrideTuning: 0
   tuning:

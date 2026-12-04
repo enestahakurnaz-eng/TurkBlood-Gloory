@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "Bozk\u0131r B\xF6r\xFC Bey"
   isBoss: 1
   portrait: {fileID: 0}
-  prefab: {fileID: 0}
+  prefab: {fileID: 6299425076550382596, guid: c5ed115c7ce0dce438984e2f14920273, type: 3}
   maxHealth: 210
   overrideTuning: 1
   tuning:

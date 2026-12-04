@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: Deste Pehlivan
   isBoss: 0
   portrait: {fileID: 0}
-  prefab: {fileID: 0}
+  prefab: {fileID: 6964373603723829353, guid: 39dc796c6f1fb114695f8b323a7004a3, type: 3}
   maxHealth: 210
   overrideTuning: 1
   tuning:

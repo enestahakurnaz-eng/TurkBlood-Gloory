@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "Acemi O\u011Flan"
   isBoss: 0
   portrait: {fileID: 0}
-  prefab: {fileID: 0}
+  prefab: {fileID: 3596422339404975314, guid: 91b224f200e1865438d0fe02f243a05a, type: 3}
   maxHealth: 280
   overrideTuning: 1
   tuning:

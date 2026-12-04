@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "Ba\u015Fpehlivan"
   isBoss: 1
   portrait: {fileID: 0}
-  prefab: {fileID: 0}
+  prefab: {fileID: 1416097756967744884, guid: 8bd384de37c2ce9408d3f0a482da4c61, type: 3}
   maxHealth: 378
   overrideTuning: 1
   tuning:

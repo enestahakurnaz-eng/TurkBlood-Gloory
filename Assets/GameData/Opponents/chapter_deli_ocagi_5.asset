@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "Deliba\u015F\u0131"
   isBoss: 1
   portrait: {fileID: 0}
-  prefab: {fileID: 0}
+  prefab: {fileID: 3911692969045305232, guid: 0b13b540a806af54cbff77290e0d77bb, type: 3}
   maxHealth: 392
   overrideTuning: 1
   tuning:

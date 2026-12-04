@@ -14,6 +14,7 @@ namespace SwordDuel.Combat
         public static readonly int Dodge = Animator.StringToHash("Dodge");
         public static readonly int DodgeDir = Animator.StringToHash("DodgeDir");     // int -1 / +1
         public static readonly int Parry = Animator.StringToHash("Parry");
+        public static readonly int ParryImpact = Animator.StringToHash("ParryImpact"); // parry tuttu: kılıç çarpışması
         public static readonly int Hit = Animator.StringToHash("Hit");
         public static readonly int Stagger = Animator.StringToHash("Stagger");
         public static readonly int Stunned = Animator.StringToHash("Stunned");       // bool
@@ -35,6 +36,8 @@ namespace SwordDuel.Combat
         [Tooltip("Darbe efektlerinin çıkacağı nokta (göğüs). Boşsa transform + 1.2m.")]
         [SerializeField] protected Transform hitPoint;
         [SerializeField] protected Transform weaponTip;
+        [Tooltip("Animator'sız karakterler için prosedürel hareket. Boşsa çocuklarda aranır.")]
+        [SerializeField] protected SwordDuel.VFX.ProceduralCombatMotion motion;
 
         public event Action<float, float> HealthChanged; // mevcut, azami
         public event Action<Combatant> Died;
@@ -60,6 +63,7 @@ namespace SwordDuel.Combat
         protected virtual void Awake()
         {
             Health = maxHealth;
+            if (motion == null) motion = GetComponentInChildren<SwordDuel.VFX.ProceduralCombatMotion>();
 
             if (animator != null && animator.runtimeAnimatorController != null)
             {
@@ -115,23 +119,29 @@ namespace SwordDuel.Combat
 
         // ---- Parametre yoksa uyarı basmayan animator sarmalayıcıları ----
 
+        // Aynı parametreler prosedürel harekete de iletilir; Animator varsa ikisi birlikte çalışır.
+
         protected void AnimTrigger(int hash)
         {
+            if (motion != null) motion.OnAnimTrigger(hash);
             if (animator != null && _animParams.Contains(hash)) animator.SetTrigger(hash);
         }
 
         protected void AnimBool(int hash, bool value)
         {
+            if (motion != null) motion.OnAnimBool(hash, value);
             if (animator != null && _animParams.Contains(hash)) animator.SetBool(hash, value);
         }
 
         protected void AnimInt(int hash, int value)
         {
+            if (motion != null) motion.OnAnimInt(hash, value);
             if (animator != null && _animParams.Contains(hash)) animator.SetInteger(hash, value);
         }
 
         protected void AnimFloat(int hash, float value)
         {
+            if (motion != null) motion.OnAnimFloat(hash, value);
             if (animator != null && _animParams.Contains(hash)) animator.SetFloat(hash, value);
         }
     }

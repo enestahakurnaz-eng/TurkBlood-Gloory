@@ -134,6 +134,7 @@ namespace SwordDuel.Combat
 
             SetMaxHealth(stats.maxHealth, true);
             _shield.Configure(stats.shieldDurability);
+            AnimFloat(AnimParams.Speed, stats.attackSpeed); // hızlı silah = hızlı savurma animasyonu
         }
 
         private void Start()
@@ -367,6 +368,7 @@ namespace SwordDuel.Combat
                 _parryTime = -999f;
                 _parryLockoutUntil = 0f;
                 _rage.Add(rageOnParry);
+                AnimTrigger(AnimParams.ParryImpact);
                 point = Vector3.Lerp(WeaponTipPosition, enemy != null ? enemy.WeaponTipPosition : HitPoint, 0.5f);
                 GameEvents.RaiseCrowdCheer("Usta işi!", 1);
             }

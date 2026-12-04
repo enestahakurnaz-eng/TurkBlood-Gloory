@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "G\xF6kt\xFCrk Eri"
   isBoss: 0
   portrait: {fileID: 0}
-  prefab: {fileID: 0}
+  prefab: {fileID: 7398631236489027009, guid: f71ed16c0ff87bc4a960dcda4bf27989, type: 3}
   maxHealth: 120
   overrideTuning: 1
   tuning:
