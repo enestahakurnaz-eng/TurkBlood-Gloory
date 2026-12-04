@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25fec42d85a08554fae298dc9c93a20f, type: 3}
+  m_Name: potion_kalkan
+  m_EditorClassIdentifier: Assembly-CSharp::SwordDuel.Data.PotionDefinition
+  id: potion_kalkan
+  displayName: "Kalkan Yenileme \u0130ksiri"
+  description: "Kalkan\u0131 onar\u0131r ve tamamen doldurur."
+  icon: {fileID: 0}
+  priceSilver: 150
+  priceGold: 0
+  requiredLevel: 1
+  iapOnly: 0
+  potionType: 2
+  maxStack: 9

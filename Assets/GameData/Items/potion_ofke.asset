@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25fec42d85a08554fae298dc9c93a20f, type: 3}
+  m_Name: potion_ofke
+  m_EditorClassIdentifier: Assembly-CSharp::SwordDuel.Data.PotionDefinition
+  id: potion_ofke
+  displayName: "\xD6fke \u0130ksiri"
+  description: "\xD6fke bar\u0131n\u0131n yar\u0131s\u0131n\u0131 doldurur."
+  icon: {fileID: 0}
+  priceSilver: 200
+  priceGold: 0
+  requiredLevel: 1
+  iapOnly: 0
+  potionType: 1
+  maxStack: 9

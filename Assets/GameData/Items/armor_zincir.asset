@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0245c6730c74b341843347374fa5654, type: 3}
+  m_Name: armor_zincir
+  m_EditorClassIdentifier: Assembly-CSharp::SwordDuel.Data.ArmorDefinition
+  id: armor_zincir
+  displayName: "Zincir Z\u0131rh"
+  description: "\xD6rme zincir g\xF6mlek."
+  icon: {fileID: 0}
+  priceSilver: 2400
+  priceGold: 0
+  requiredLevel: 7
+  iapOnly: 0
+  slot: 1
+  healthBonus: 60
+  damageReduction: 0.12

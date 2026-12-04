@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13457f96f94e6fd4face4bd464cad5da, type: 3}
+  m_Name: weapon_pasli_kilic
+  m_EditorClassIdentifier: Assembly-CSharp::SwordDuel.Data.WeaponDefinition
+  id: weapon_pasli_kilic
+  displayName: "Pasl\u0131 K\u0131l\u0131\xE7"
+  description: "Meydana ilk ad\u0131m\u0131n\u0131 atanlar\u0131n k\u0131l\u0131c\u0131."
+  icon: {fileID: 0}
+  priceSilver: 0
+  priceGold: 0
+  requiredLevel: 1
+  iapOnly: 0
+  weaponClass: 0
+  damageMultiplier: 1
+  attackSpeed: 1
+  critChanceBonus: 0
+  critDamageMultiplier: 1
+  bleedDps: 0
+  bleedDuration: 0
+  guardDamage: 10
+  armorPenetration: 0
+  prefab: {fileID: 0}

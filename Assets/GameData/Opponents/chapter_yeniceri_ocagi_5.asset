@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3dd5bdc0a833c84f8cf37eec9b3edbe, type: 3}
+  m_Name: chapter_yeniceri_ocagi_5
+  m_EditorClassIdentifier: Assembly-CSharp::SwordDuel.Data.OpponentDefinition
+  id: chapter_yeniceri_ocagi_5
+  displayName: "Ba\u015F Yeni\xE7eri"
+  isBoss: 1
+  portrait: {fileID: 0}
+  prefab: {fileID: 0}
+  maxHealth: 0
+  overrideTuning: 0
+  tuning:
+    baseDamage: 18
+    shieldDamage: 42
+    heavyDamageMultiplier: 1.8
+    heavyShieldDamage: 9999
+    telegraphTime: 0.57
+    heavyTelegraphScale: 1.3
+    strikeTime: 0.28
+    comboGap: 0.16800001
+    idleMin: 1.1
+    idleMax: 2
+    recoverTime: 0.6
+    minCombo: 2
+    maxCombo: 5
+    heavyChance: 0.35
+    blockChance: 0.55
+    adaptiveBlockPerHit: 0.08
+    maxBlockChance: 0.9
+    parriedStagger: 1.6
+    punishDuration: 1.8
+    feintFakePortion: 0.55
+    feintMinRealTime: 0.3
+  armor: 0.27
+  guardDurability: 140
+  silverReward: 3000
+  goldReward: 50
+  xpReward: 1000

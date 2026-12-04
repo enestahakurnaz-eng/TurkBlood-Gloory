@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c667ae01624ddc846ad00bd12c86c256, type: 3}
+  m_Name: chapter_er_meydani
+  m_EditorClassIdentifier: Assembly-CSharp::SwordDuel.Data.ChapterDefinition
+  id: chapter_er_meydani
+  title: "B\xF6l\xFCm 3 \u2013 Edirne Er Meydan\u0131"
+  description: "Kalkan yok. Yaln\u0131zca ka\xE7\u0131nma ve kar\u015F\u0131 hamle."
+  opponents:
+  - {fileID: 11400000, guid: 8a945e4276bbac943a655cdad0b1d230, type: 2}
+  - {fileID: 11400000, guid: 60a1e38b82735a14fb3e16e0c7485b0f, type: 2}
+  - {fileID: 11400000, guid: 2684c31d68cf3f8438b7fb466458865e, type: 2}
+  - {fileID: 11400000, guid: 4fbdbdabaac102749862813f2cada2d6, type: 2}
+  - {fileID: 11400000, guid: 53635f605fa5f1c4e96955308a1226c3, type: 2}
+  playerShieldDisabled: 1
+  arenaPrefab: {fileID: 0}
+  medalGoldReward: 40

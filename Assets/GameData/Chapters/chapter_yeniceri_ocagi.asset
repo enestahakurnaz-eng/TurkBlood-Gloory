@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c667ae01624ddc846ad00bd12c86c256, type: 3}
+  m_Name: chapter_yeniceri_ocagi
+  m_EditorClassIdentifier: Assembly-CSharp::SwordDuel.Data.ChapterDefinition
+  id: chapter_yeniceri_ocagi
+  title: "B\xF6l\xFCm 5 \u2013 Yeni\xE7eri Oca\u011F\u0131"
+  description: "B\xFCy\xFCk final. Oca\u011F\u0131n en iyileri ve Ba\u015F Yeni\xE7eri."
+  opponents:
+  - {fileID: 11400000, guid: 969df30a6fafd5c4ab6057c8742cf521, type: 2}
+  - {fileID: 11400000, guid: d1242e20ad81768488809e4485b76dba, type: 2}
+  - {fileID: 11400000, guid: 283c804c667bd694a9d09ec05ee714b5, type: 2}
+  - {fileID: 11400000, guid: 5ceff21862427c141a3582ce99257e1b, type: 2}
+  - {fileID: 11400000, guid: 17fd4910738f9be49be08f522927a2b9, type: 2}
+  playerShieldDisabled: 0
+  arenaPrefab: {fileID: 0}
+  medalGoldReward: 60

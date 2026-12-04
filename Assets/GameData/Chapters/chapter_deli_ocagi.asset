@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c667ae01624ddc846ad00bd12c86c256, type: 3}
+  m_Name: chapter_deli_ocagi
+  m_EditorClassIdentifier: Assembly-CSharp::SwordDuel.Data.ChapterDefinition
+  id: chapter_deli_ocagi
+  title: "B\xF6l\xFCm 4 \u2013 Ak\u0131nc\u0131 & Deli Oca\u011F\u0131"
+  description: "Kalkan kullanmazlar ama soluk ald\u0131rmadan sald\u0131r\u0131rlar."
+  opponents:
+  - {fileID: 11400000, guid: c7abf640385544c4c8e9f18a8e2f9802, type: 2}
+  - {fileID: 11400000, guid: b03972b67a5f98b4f8607d683968c855, type: 2}
+  - {fileID: 11400000, guid: 7188ab18d7951f04b87e2d53549718f9, type: 2}
+  - {fileID: 11400000, guid: 491ec33c5eb02ad4fb5c32f89455fff6, type: 2}
+  - {fileID: 11400000, guid: 72c7ecf65f8eaac4ba9d538487e3b31c, type: 2}
+  playerShieldDisabled: 0
+  arenaPrefab: {fileID: 0}
+  medalGoldReward: 50

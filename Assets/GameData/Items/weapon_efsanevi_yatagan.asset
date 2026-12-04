@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13457f96f94e6fd4face4bd464cad5da, type: 3}
+  m_Name: weapon_efsanevi_yatagan
+  m_EditorClassIdentifier: Assembly-CSharp::SwordDuel.Data.WeaponDefinition
+  id: weapon_efsanevi_yatagan
+  displayName: "Efsanevi Yata\u011Fan"
+  description: "Usta i\u015Fi, alt\u0131n kakmal\u0131 yata\u011Fan. Yaln\u0131zca Efsanevi Yata\u011Fan Paketi ile."
+  icon: {fileID: 0}
+  priceSilver: 0
+  priceGold: 0
+  requiredLevel: 1
+  iapOnly: 1
+  weaponClass: 1
+  damageMultiplier: 1.25
+  attackSpeed: 1.3
+  critChanceBonus: 0.2
+  critDamageMultiplier: 1.5
+  bleedDps: 6
+  bleedDuration: 4
+  guardDamage: 12
+  armorPenetration: 0.1
+  prefab: {fileID: 0}

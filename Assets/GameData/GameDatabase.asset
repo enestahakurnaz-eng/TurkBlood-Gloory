@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0231330c9151d8544b5fa92e4356689c, type: 3}
+  m_Name: GameDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::SwordDuel.Data.GameDatabase
+  chapters:
+  - {fileID: 11400000, guid: 1f7a3c84133722048b249e18f6fd720c, type: 2}
+  - {fileID: 11400000, guid: b02ecd9aa574481478f8c82733e7a6da, type: 2}
+  - {fileID: 11400000, guid: c776d51c2bfdb2b43a8c0dbd12c52136, type: 2}
+  - {fileID: 11400000, guid: 1c3530cb64dcea64791dbbea65861b61, type: 2}
+  - {fileID: 11400000, guid: ad06f3c9ddefb8e4389bdc9b0e9c2d20, type: 2}
+  items:
+  - {fileID: 11400000, guid: 605512bc3012955429656ed7c92647d1, type: 2}
+  - {fileID: 11400000, guid: a4f9db324a90d0f4eb953fd34266c88d, type: 2}
+  - {fileID: 11400000, guid: f9b9090ab43324745ab7b14e68ea4858, type: 2}
+  - {fileID: 11400000, guid: 496dc2e608fd0eb41831d4454d268227, type: 2}
+  - {fileID: 11400000, guid: 4c1c4e7d49e6c0e4594dd13fbd9b1e20, type: 2}
+  - {fileID: 11400000, guid: d68e8992b7c7d3048ba422aee3c30aaf, type: 2}
+  - {fileID: 11400000, guid: f3e0308f796c6094aa5406153b028e1b, type: 2}
+  - {fileID: 11400000, guid: 1517272407ec4444492ebafd546cdee8, type: 2}
+  - {fileID: 11400000, guid: b6fbcc658b3e3ca4d87ddb9eb54acc08, type: 2}
+  - {fileID: 11400000, guid: 40ed3b7054d80514b855c3de3a9de90b, type: 2}
+  - {fileID: 11400000, guid: 9e4360a2c0976ad469725235385d333e, type: 2}
+  - {fileID: 11400000, guid: 9846f06a040348b49ae25aaaa491cfb2, type: 2}
+  - {fileID: 11400000, guid: c53fb576878f6104e9f9c328fc944dd7, type: 2}
+  - {fileID: 11400000, guid: d9a17c8a0213a4549ac4389b76b0d2dd, type: 2}
+  - {fileID: 11400000, guid: 556733414398cb34ab656386142a28ad, type: 2}
+  startingWeapon: {fileID: 11400000, guid: 605512bc3012955429656ed7c92647d1, type: 2}
+  startingShield: {fileID: 11400000, guid: f3e0308f796c6094aa5406153b028e1b, type: 2}
+  startingSilver: 200
+  startingHealthPotions: 2
+  maxLevel: 50
+  baseXpPerLevel: 100
+  xpGrowth: 1.2
+  statPointsPerLevel: 3
+  lossSilverFraction: 0.25
+  lossXpFraction: 0.2
+  dailyChestSilver: 250
+  dailyChestGold: 5
+  dailyChestCooldownHours: 24
+  sharpenFights: 3
+  sharpenDamageBonus: 0.15
+  legendaryPackItems:
+  - {fileID: 11400000, guid: d68e8992b7c7d3048ba422aee3c30aaf, type: 2}
+  legendaryPackGold: 100
